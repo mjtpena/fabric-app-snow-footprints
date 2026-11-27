@@ -1,0 +1,107 @@
+1
+00:00:03,200 --> 00:00:06,200
+Fresh snow tells you who actually walked into your
+
+2
+00:00:06,200 --> 00:00:09,080
+shops, and who stayed home because of the storm.
+
+3
+00:00:09,530 --> 00:00:13,011
+Snow, cold, and wind routinely move store footfall
+
+4
+00:00:13,011 --> 00:00:15,170
+by a third on the same weekday.
+
+5
+00:00:15,620 --> 00:00:18,768
+Snow Footprints fits each shop to its own weather curve
+
+6
+00:00:18,768 --> 00:00:22,030
+so you compare stores fairly and staff tomorrow properly.
+
+7
+00:00:22,987 --> 00:00:26,576
+Every pair of dark bootprints represents ten visitors
+
+8
+00:00:26,576 --> 00:00:29,487
+walking off the high street into a doorway.
+
+9
+00:00:29,937 --> 00:00:33,002
+Switching to the Weather Impact lens shows how much
+
+10
+00:00:33,002 --> 00:00:36,007
+footfall the storm is pulling off each storefront.
+
+11
+00:00:36,457 --> 00:00:40,323
+The Weather-Normalised Index lens strips weather out completely
+
+12
+00:00:40,323 --> 00:00:42,777
+so stores line up around one point zero.
+
+13
+00:00:43,586 --> 00:00:47,116
+The Today panel ranks what needs attention right now.
+
+14
+00:00:47,566 --> 00:00:51,791
+Clicking tomorrow’s snow staffing alert jumps straight to the forecast
+
+15
+00:00:51,791 --> 00:00:55,231
+and highlights every store off roster by fifteen percent.
+
+16
+00:00:56,030 --> 00:00:59,360
+Store planners and retail ops leads share the same
+
+17
+00:00:59,360 --> 00:01:03,090
+high street view, while model constants stay admin-only.
+
+18
+00:01:03,900 --> 00:01:06,442
+In the Thaw Report, the snow day three weeks
+
+19
+00:01:06,442 --> 00:01:09,330
+ago looked thirty-five percent down in raw counts.
+
+20
+00:01:09,780 --> 00:01:12,776
+Once weather is stripped out, every calibrated shop
+
+21
+00:01:12,776 --> 00:01:15,890
+lands right around a Weather-Normalised Index of one.
+
+22
+00:01:16,340 --> 00:01:18,986
+Pine and Salt Kiosk has fewer than three clean
+
+23
+00:01:18,986 --> 00:01:22,150
+weeks, so it stays marked calibrating with no forecast.
+
+24
+00:01:22,950 --> 00:01:29,070
+Roster Nudge turns tomorrow’s two-millimetre snow forecast into concrete staff-hour adjustments.
+
+25
+00:01:29,520 --> 00:01:35,340
+Logging a staffing call records the decision alongside the model’s predicted lift.
+
+26
+00:01:36,153 --> 00:01:39,915
+Aggregate door counts, honest weather baselines, and calm
+
+27
+00:01:39,915 --> 00:01:43,413
+staffing calls, all running on Microsoft Fabric Apps.
